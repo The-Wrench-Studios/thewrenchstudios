@@ -1,6 +1,14 @@
 const posts = [
 
    {
+    title: "[13] Master Freeze's Strongest Opponents",
+    section: "icebox",
+    date: "2026-12-04",
+    meta: "Top 10 strongest opponents who fought Master Freeze.",
+    file: "icebox/13_ Master Freeze's Strongest Opponents.pdf"
+  },
+   
+   {
     title: "[12] Shinobi: Art of Vengeance",
     section: "icebox",
     date: "2026-11-27",
