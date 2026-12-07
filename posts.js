@@ -1,5 +1,13 @@
 const posts = [
 
+    {
+    title: "Master Freeze Favorites Lineup",
+    section: "art",
+    date: "2026-12-07",
+    meta: "A personalized version of the Viltrumite panel.",
+    file: "artwork/Master Freeze Lineup [Viltrumites].pdf"
+    },
+   
    {
     title: "[13] Master Freeze's Strongest Opponents",
     section: "icebox",
