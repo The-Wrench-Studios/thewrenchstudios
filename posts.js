@@ -1,5 +1,13 @@
 const posts = [
 
+   {
+    title: "[14] Master Freeze's Strongest Opponents",
+    section: "icebox",
+    date: "2026-12-11",
+    meta: "10 characters that inspired the creation of Master Freeze.",
+    file: "icebox/14_ Inspirations for Master Freeze.pdf"
+  },
+    
     {
     title: "Master Freeze Favorites Lineup",
     section: "art",
