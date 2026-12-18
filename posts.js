@@ -1,6 +1,14 @@
 const posts = [
 
    {
+    title: "[15] Characters Who Lose to Master Freeze",
+    section: "icebox",
+    date: "2026-12-18",
+    meta: "10 characters who would lose in a fight against Master Freeze.",
+    file: "icebox/15_ Characters Who Lose to Master Freeze.pdf"
+  },
+   
+   {
     title: "[14] Inspirations for Master Freeze",
     section: "icebox",
     date: "2026-12-11",
