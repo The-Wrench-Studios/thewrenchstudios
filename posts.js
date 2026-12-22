@@ -1,6 +1,22 @@
 const posts = [
 
    {
+    title: "Master Freeze Official Logo",
+    section: "art",
+    date: "2026-12-22",
+    meta: "A new era of the legend himself.",
+    file: "artwork/MF New Era Black.png"
+    },
+   
+    {
+    title: "Master Freeze Birthday Collection",
+    section: "art",
+    date: "2026-12-22",
+    meta: "Happy Birthday Master Freeze!",
+    file: "artwork/Master Freeze Birthday Collection.pdf"
+    },
+   
+   {
     title: "[15] Characters Who Lose to Master Freeze",
     section: "icebox",
     date: "2026-12-18",
