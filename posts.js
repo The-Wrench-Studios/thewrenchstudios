@@ -1,13 +1,5 @@
 const posts = [
 
-  {
-    title: "[16] Master Freeze Alpha vs Beta",
-    section: "icebox",
-    date: "2026-12-25",
-    meta: "The main differences berween between the two most powerful versions of Master Freeze.",
-    file: "icebox/16_ Master Freeze Alpha vs Beta.pdf"
-  },
-
    {
     title: "Master Freeze Official Logo",
     section: "art",
