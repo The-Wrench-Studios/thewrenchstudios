@@ -1,6 +1,14 @@
 const posts = [
 
    {
+    title: "[17] The Future of Master Freeze",
+    section: "icebox",
+    date: "2026-12-31",
+    meta: "The plans for the future of Master Freeze.",
+    file: "icebox/17_ The Future of Master Freeze.pdf"
+    },
+
+   {
     title: "[16] Master Freeze Alpha vs. Beta",
     section: "icebox",
     date: "2026-12-25",
