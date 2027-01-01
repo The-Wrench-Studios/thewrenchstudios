@@ -1,5 +1,13 @@
 const posts = [
 
+    {
+    title: "[18] Avengers: Doomsday",
+    section: "icebox",
+    date: "2027-01-01",
+    meta: "A new era that begins with doom.",
+    file: "icebox/18_ Avengers Doomsday.pdf"
+    },
+
    {
     title: "[17] The Future of Master Freeze",
     section: "icebox",
